@@ -10,3 +10,11 @@ logs/*.log
 .DS_Store
 .idea/
 .vscode/
+
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
